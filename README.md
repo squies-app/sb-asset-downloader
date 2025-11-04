@@ -1,7 +1,3 @@
-Here’s a ready-to-commit README.md section for your GitHub repo, describing the download-storyblok-assets.js script in a clean and professional format:
-
-⸻
-
 🍋 Storyblok Asset Downloader
 
 A Node.js CLI utility to bulk download all assets from a Storyblok￼ space, including folder structures.
