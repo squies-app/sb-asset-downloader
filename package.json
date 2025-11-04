@@ -1,0 +1,16 @@
+{
+  "name": "sb-asset-downloader",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "private": true,
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "p-limit": "^7.2.0",
+    "undici": "^7.16.0",
+    "zod": "^4.1.12"
+  }
+}

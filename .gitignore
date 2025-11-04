@@ -1,0 +1,8 @@
+
+idea/
+.idea
+
+storyblok_assets/
+
+node_modules/
+.env
