@@ -1,4 +1,4 @@
-🍋 Storyblok Asset Downloader
+# 🍋 Storyblok Asset Downloader
 
 A Node.js CLI utility to bulk download all assets from a Storyblok￼ space, including folder structures.
 It leverages the Storyblok Management API with built-in pagination, rate-limit handling, and concurrent downloads.
@@ -21,7 +21,6 @@ npm i undici p-limit zod
 
 
 
-⸻
 
 🧠 Environment Variables
 
