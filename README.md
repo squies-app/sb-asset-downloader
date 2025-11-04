@@ -12,7 +12,6 @@ It leverages the Storyblok Management API with built-in pagination, rate-limit h
 	•	🧠 Includes retry logic for transient HTTP errors (429, 5xx)
 	•	💾 Saves assets with safe filenames and preserves folder hierarchy
 
-⸻
 
 ⚙️ Requirements
 	•	Node.js ≥ 18
@@ -32,7 +31,6 @@ STORYBLOK_SPACE_ID=your_space_id
 STORYBLOK_OAUTH_TOKEN=your_oauth_token
 
 
-⸻
 
 🚀 Usage
 
@@ -48,7 +46,6 @@ Flag	Description	Default
 --perPage	Items per API page	100
 
 
-⸻
 
 📦 Example Output
 
@@ -56,7 +53,6 @@ Found 642 assets. Starting downloads…
 Downloaded 642/642. Success: 642, Failed: 0, Output: ./storyblok_assets
 
 
-⸻
 
 🧰 File Structure
 
